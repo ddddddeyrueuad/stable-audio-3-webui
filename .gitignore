@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Downloaded models
+models/
+
+# Outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Models (downloaded by HF)
+*.safetensors
+*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
+*.txt
